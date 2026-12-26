@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.laju.app",
+      "sha256_cert_fingerprints": [
+        "5F:27:54:E8:AD:1B:3F:F0:AA:BD:86:5D:CD:EB:A8:34:F9:4E:8C:6D:9C:37:03:CD:06:26:CE:E0:FD:A3:EC:ED"
+      ]
+    }
+  }
+]
